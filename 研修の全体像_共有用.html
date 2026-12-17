@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>運動療育スタッフ研修の全体像</title>
+<meta name="claude:search" content="放課後等デイサービスの運動療育スタッフ研修の構成と流れを1枚にまとめた共有ページ。研修の考え方の図、入社前から2年目までの段階、1週目と3か月の日程、モジュール一覧、研修テキスト16章との対応、修了の基準を示す。研修計画書、カリキュラム表、研修マップとも呼べる。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1c2b);--ink:light-dark(#14263d,#e8eef5);--sub:light-dark(#4a5d73,#a9b8c8);
+--line:light-dark(#d9e1ea,#2a3d52);--panel:light-dark(#f3f6f9,#162638);
+--blue:#2f6fb8;--green:#2f8a64;--orange:#e07a2e;--deep:light-dark(#1f3a5f,#1f3a5f);
+--b2:light-dark(#e6eef8,#1b3150);--g2:light-dark(#e4f2eb,#183a2d);--o2:light-dark(#fcebdd,#46301d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;margin:.2em 0 .4em;font-weight:900}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.3;margin:0 0 .6em;font-weight:900}
+h3{font-size:18px;margin:0 0 .4em}
+p{margin:.4em 0 .8em;max-width:46em}
+small,.note{font-size:13.5px;color:var(--sub)}
+.hero{background:var(--deep);color:#fff}
+.hero .note{color:#c6d4e4}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.lead{font-size:18px;color:#e7eef6}
+.goal{background:#fff;color:#14263d;border-radius:14px;padding:16px 20px;margin-top:16px}
+.goal b{color:var(--orange)}
+.draft{display:inline-block;background:#ffffff22;border:1px solid #ffffff55;border-radius:99px;padding:2px 12px;font-size:13.5px}
+figure{margin:0}
+.hero svg{width:100%;height:auto;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto;display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:8px;font-size:15px}
+.scroll a:hover,.scroll a:focus-visible{background:var(--panel);outline:2px solid var(--blue)}
+.alt{background:var(--panel)}
+/* stages */
+.stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.stage{background:var(--bg);border-radius:12px;padding:14px;border-top:6px solid var(--c)}
+.stage .when{font-size:13.5px;color:var(--sub)}
+.stage .name{font-weight:900;font-size:18px;margin:2px 0 6px}
+.stage .lv{font-size:15px}
+.stage .lv b{color:var(--c)}
+/* week grid */
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.day{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.day .d{font-weight:900;color:var(--blue)}
+.day ul{margin:6px 0 0;padding-left:1.1em;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:0 6px;margin-right:4px;color:#fff;background:var(--c,#667)}
+/* weeks */
+.weeks{display:grid;gap:6px}
+.wk{display:grid;grid-template-columns:4.5em minmax(0,1.4fr) minmax(0,1fr) minmax(0,1.3fr);gap:10px;align-items:center;padding:8px 12px;border-radius:10px;background:var(--bg)}
+.wk .n{font-weight:900}
+.ojt{height:26px;border-radius:6px;display:flex;align-items:center;padding:0 8px;font-size:13.5px;font-weight:700;color:#fff}
+/* modules */
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mod{background:var(--bg);border-radius:14px;padding:16px;border:1px solid var(--line)}
+.mod h3{display:flex;gap:8px;align-items:center}
+.mod h3 i{font-style:normal;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;background:var(--c);flex:none}
+.mod ul{list-style:none;padding:0;margin:0}
+.mod li{display:grid;grid-template-columns:3em minmax(0,1fr) auto;gap:6px;padding:6px 0;border-top:1px dashed var(--line);font-size:15px}
+.mod li .no{font-weight:700;color:var(--c)}
+.mod li .t{color:var(--sub);font-size:13.5px;white-space:nowrap}
+.star{color:var(--orange);font-weight:900}
+.core{border:2px solid var(--orange)}
+/* text map */
+.parts{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.part{border-radius:12px;padding:12px;background:var(--c2);border-top:5px solid var(--c)}
+.part .pn{font-size:13.5px;font-weight:700;color:var(--c)}
+.part .pt{font-weight:900;margin-bottom:6px;line-height:1.35}
+.part ol{margin:0;padding:0;list-style:none;font-size:14px}
+.part li{padding:3px 0;border-top:1px solid var(--line)}
+.part li span{color:var(--sub);font-size:13px;display:block}
+/* session */
+.sess{display:flex;gap:4px;margin:10px 0 6px}
+.sess div{border-radius:8px;padding:10px;color:#fff;font-weight:700;font-size:15px;line-height:1.35}
+.sess span{display:block;font-weight:400;font-size:13.5px;opacity:.95}
+.pts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;font-size:14.5px}
+/* mind */
+.mind{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:m}
+.mind div{background:var(--bg);border-radius:12px;padding:14px;border-left:5px solid var(--blue)}
+.mind b{display:block;font-size:17px}
+.mind div:nth-child(6){border-left-color:var(--orange)}
+/* checklist */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.chk h3{margin-top:14px}
+.chk ul{margin:0;padding-left:1.2em}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel);font-weight:700}
+.box{border-radius:14px;padding:16px 20px;background:var(--o2);border:1px solid var(--orange)}
+.box h3{color:var(--orange)}
+ol.ask{padding-left:1.4em}
+ol.ask li{margin:4px 0}
+code{font-size:14px;background:var(--panel);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+@media(max-width:980px){.stages,.days{grid-template-columns:repeat(2,minmax(0,1fr))}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.mods{grid-template-columns:minmax(0,1fr)}.mind{grid-template-columns:repeat(2,minmax(0,1fr))}.pts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero .grid,.two{grid-template-columns:minmax(0,1fr)}.wk{grid-template-columns:3.6em minmax(0,1fr)}.wk .task{grid-column:2}.wk .ojt{grid-column:2}.sess{flex-wrap:wrap}.sess div{flex:1 1 40%!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--sub)}.stack td:empty{display:none}.stages,.days,.parts,.mind{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in grid">
+<div>
+<span class="draft">研修構成v3（提案中）と研修テキスト改訂版（2026年12月）にもとづく</span>
+<h1>CREDO運動療育<br>スタッフ研修の全体像</h1>
+<p class="lead">実技の中心はコオーディネーション・トレーニング。感覚統合とBBITは、子どもを見るときの理論の背景として座学で学ぶだけで、実技は行いません。</p>
+<div class="goal">
+<b>3か月後のゴール</b><br>
+7つの心構えにそって、1回のセッション（60分）を自分で組み立てて実施できる指導員になる。
+</div>
+</div>
+<figure>
+<svg viewBox="0 0 560 430" role="img" aria-label="CREDOの運動療育モデル。土台の安心の上に7つの能力、その上に方法、終わり方、目的が積み重なる">
+<g font-family="Zen Kaku Gothic New, Hiragino Sans, sans-serif" fill="#fff">
+<polygon points="170,10 390,10 410,78 150,78" fill="#ffffff22" stroke="#ffffff66"/>
+<text x="280" y="38" text-anchor="middle" font-size="15" font-weight="700">目的（Mission）</text>
+<text x="280" y="61" text-anchor="middle" font-size="13">「無理」から「やればできる」へ</text>
+<polygon points="148,84 412,84 432,152 128,152" fill="#e07a2e"/>
+<text x="280" y="112" text-anchor="middle" font-size="15" font-weight="700">終わり方</text>
+<text x="280" y="135" text-anchor="middle" font-size="13">ふり返り＋「やればできた！」を集める</text>
+<polygon points="126,158 434,158 456,226 104,226" fill="#3d7cc9"/>
+<text x="280" y="186" text-anchor="middle" font-size="15" font-weight="700">方法</text>
+<text x="280" y="209" text-anchor="middle" font-size="13">かんたんな動き＋ひと工夫の負荷／気づきを待つ</text>
+<polygon points="102,232 458,232 482,330 78,330" fill="#ffffff"/>
+<text x="280" y="256" text-anchor="middle" font-size="15" font-weight="900" fill="#14263d">中核：7つのコオーディネーション能力</text>
+<rect x="104" y="268" width="112" height="50" rx="8" fill="#2f6fb8"/>
+<text x="160" y="289" text-anchor="middle" font-size="12" font-weight="700">感覚をととのえる</text>
+<text x="160" y="308" text-anchor="middle" font-size="11">バランス・リズム化・分化</text>
+<rect x="224" y="268" width="112" height="50" rx="8" fill="#2f8a64"/>
+<text x="280" y="289" text-anchor="middle" font-size="12" font-weight="700">すばやく動く</text>
+<text x="280" y="308" text-anchor="middle" font-size="11">反応・定位</text>
+<rect x="344" y="268" width="112" height="50" rx="8" fill="#e07a2e"/>
+<text x="400" y="289" text-anchor="middle" font-size="12" font-weight="700">組み立て切り替える</text>
+<text x="400" y="308" text-anchor="middle" font-size="11">連結・変換</text>
+<polygon points="76,336 484,336 508,402 52,402" fill="#14263d" stroke="#ffffff55"/>
+<text x="280" y="364" text-anchor="middle" font-size="15" font-weight="700">土台：安心（心理的安全性）</text>
+<text x="280" y="387" text-anchor="middle" font-size="13">否定しない・比べない・失敗を咎めない</text>
+<text x="280" y="424" text-anchor="middle" font-size="12" fill="#c6d4e4">理論的な背景（座学のみ）：脳の原則・運動発達・感覚統合とBBITの考え方</text>
+</g>
+</svg>
+</figure>
+</div>
+</header>
+
+<nav aria-label="このページの目次"><div class="scroll">
+<a href="#stages">研修の段階</a><a href="#week1">1週目</a><a href="#weeks">3か月</a><a href="#modules">モジュール</a><a href="#text">研修テキスト</a><a href="#session">1回の流れ</a><a href="#mind">7つの心構え</a><a href="#finish">修了の基準</a><a href="#rules">教材のきまり</a><a href="#decide">決めること</a>
+</div></nav>
+
+<section class="band alt" id="stages"><div class="in">
+<h2>研修は5つの段階で、2年目まで続く</h2>
+<div class="stages" id="stageList"></div>
+<p class="note">並行して、社会人基礎研修（1年目研修 第1〜4回）と法定研修（虐待防止、身体拘束の適正化、安全計画、感染症対策・業務継続計画、個人情報）を受けます。</p>
+</div></section>
+
+<section class="band" id="week1"><div class="in">
+<h2>1週目：午前に学び、午後は現場で見る</h2>
+<p>5日間の導入研修。午前は座学と実技練習、午後は療育の現場で見学と補助をします。終わりに「安全に補助でき、心構えにそった声かけができる」状態を目指します。</p>
+<div class="days" id="dayList"></div>
+</div></section>
+
+<section class="band alt" id="weeks"><div class="in">
+<h2>2週目〜3か月：週1回の勉強会と、現場での担当を少しずつ広げる</h2>
+<p>勉強会は「学ぶ → 現場で試す → ふり返りをもらう」の循環です。ふり返りは、まずやったことを認め、そのあとで質を高める順番で返します。</p>
+<div class="weeks" id="weekList"></div>
+<p class="note">現場の担当は、見学 → 補助 → 部分担当 → 1セッション担当の4ステップ。新人1人にメンター1人がつき、週1回15〜20分ふり返ります。</p>
+</div></section>
+
+<section class="band" id="modules"><div class="in">
+<h2>学ぶ内容は6つの分野・22モジュール。中心は実技（D）</h2>
+<p><span class="star">★</span>は必須（パートスタッフも優先して受講）。時間は1回の目安です。</p>
+<div class="mods" id="modList"></div>
+</div></section>
+
+<section class="band alt" id="text"><div class="in">
+<h2>研修テキストは7部16章。受講者が読む本になる</h2>
+<p>改訂版（2026年12月）は公的資料とCREDOの社内資料を出典にして書き直したもの。各章の下にある記号は、その章を主に使うモジュールです。</p>
+<div class="parts" id="partList"></div>
+<p class="note">置き場所：<code>ピッチ資料/スタッフ用運動療育研修原案/改訂版_2026-12/</code>（図8枚は <code>図/</code>、出典は <code>00_改訂の記録と出典一覧.md</code>）</p>
+</div></section>
+
+<section class="band" id="session"><div class="in">
+<h2>CREDOの1回の流れ（60分）：疲れる前に反応、最後は「やればできた！」</h2>
+<div class="sess" id="sessBar"></div>
+<div class="pts" id="sessPts"></div>
+<p class="note">プログラムは年2回、新しい内容に更新します（新しさ・多様さの原則）。集団で行うのは、順番を待つ・声をかけ合う・合わせて動くなど、関わりの力も育てるためです。</p>
+</div></section>
+
+<section class="band alt" id="mind"><div class="in">
+<h2>CREDO指導員の7つの心構え：研修の最初に学び、修了評価でも確かめる</h2>
+<div class="mind" id="mindList"></div>
+<p class="note">CREDOの5つのコンセプトと運動療育の考え方を、現場で使える形にしたもの（提案中）。</p>
+</div></section>
+
+<section class="band" id="finish"><div class="in two">
+<div>
+<h2>修了は3か月。模擬セッションで確かめる</h2>
+<div class="scroll" style="padding:0;display:block">
+<table class="stack">
+<thead><tr><th>方法</th><th>時期</th><th>内容</th></tr></thead>
+<tbody id="evalRows"></tbody>
+</table>
+</div>
+<h3 style="margin-top:24px">4か月目からの学び</h3>
+<p>月1回のケース検討会・指導案レビュー・「やればできた！」の共有。6か月ごとに個別支援計画のモニタリングに参加します。2年目からは、理論の深掘り、年2回のプログラム改訂、新人の指導役を担います。</p>
+</div>
+<div class="chk">
+<h2 style="font-size:22px">修了チェックリスト</h2>
+<div id="chkList"></div>
+</div>
+</div></section>
+
+<section class="band alt" id="rules"><div class="in two">
+<div>
+<h2>教材は「自分の言葉と自作の図」で作る</h2>
+<ul>
+<li>外部研修の資料（コオーディネーションのWEBセミナー、感覚統合、BBIT）は文章・図・表を写さない。内容を理解して自分の言葉で書き、出典を示す</li>
+<li>図は考え方をもとに新しく描き、図の下に「CREDO研修テキスト用に作成」と出典を書く</li>
+<li>外部研修の資料そのものは講師の準備用で、受講者には配らない</li>
+<li>数字は公的資料・論文など出典のあるものだけを使う</li>
+</ul>
+</div>
+<div class="box">
+<h3>感覚統合とBBITの扱い</h3>
+<p>どちらも座学のみ・実技なし。BBITの理論は、BBITの資料ではなく、元になったBrain Balance（メリロ博士）の論文・著書と第三者の研究で確かめて書いています。</p>
+<p>研究では、原始反射とADHDの症状に関連はあるものの、原因かどうかはわかっていません。効果を示すとした2020年の大規模研究は2025年に撤回されています。保護者に「脳のバランスが整う」とは説明しません。</p>
+</div>
+</div></section>
+
+<section class="band" id="decide"><div class="in two">
+<div>
+<h2>これから決めること</h2>
+<ol class="ask" id="askList"></ol>
+</div>
+<div>
+<h2>次に作る教材（優先順）</h2>
+<ol class="ask" id="makeList"></ol>
+<p class="note">このページは研修構成v3（<code>05_運動療育/02_新人スタッフ研修/運動療育スタッフ研修_全体構成_v3.md</code>）と研修テキスト改訂版をまとめたもの。日程・時間・心構えの言い回しは提案中で、決まり次第直します。</p>
+</div>
+</div></section>
+
+<script>
+{
+const C={A:'#1f3a5f',B:'#c0392b',C:'#2f6fb8',D:'#e07a2e',E:'#2f8a64',F:'#7a4fb0'};
+const stages=[
+['入社前〜初日','事前学習','CREDOの理念と運動療育の全体像を知っている','#7f8fa3'],
+['1週目（5日間）','導入研修','<b>①</b> 安全に補助でき、7つの心構えにそった声かけができる','#2f6fb8'],
+['2週目〜3か月','基礎研修＋OJT','<b>②</b> 1つの活動を担当できる（1か月）<br><b>③</b> 1回のセッションを組み立てて実施できる（3か月・修了）','#e07a2e'],
+['4〜12か月','実践研修','<b>④</b> 担当児を7つの能力で見立て、個別支援計画のねらいに沿って活動を改善できる','#2f8a64'],
+['2年目〜','専門・リーダー研修','<b>⑤</b> プログラムを作り、新人を指導できる → 管理者研修へ','#1f3a5f']];
+document.getElementById('stageList').innerHTML=stages.map(s=>`<div class="stage" style="--c:${s[3]}"><div class="when">${s[0]}</div><div class="name">${s[1]}</div><div class="lv">${s[2]}</div></div>`).join('');
+
+const t=(k)=>`<span class="tag" style="--c:${C[k[0]]}">${k}</span>`;
+const days=[
+['1日目',['A1','A3'],'オリエンテーション、理念と運動療育、制度と5領域','療育の見学（全体の流れ）','見学メモの共有'],
+['2日目',['B1','B2'],'安全管理、ケガと応急処置','見学（職員の立ち位置・安全確認）','安全の確認テスト（全問正解）'],
+['3日目',['A2'],'7つの心構え（ロールプレイ）','見学（声かけ）、準備・片付けの補助','よい声かけを3つ書く'],
+['4日目',['C1','C2','C3'],'脳と運動の基礎、コオーディネーション理論①②','ウォームアップの補助','見た遊びを7つの能力で分ける'],
+['5日目',['D1','D7'],'トレーニングの原理（体験）、1回の流れ（概要）','メイン課題の補助','ふり返り面談（メンター）']];
+document.getElementById('dayList').innerHTML=days.map(d=>`<div class="day"><div class="d">${d[0]}</div><div>${d[1].map(t).join('')}</div><ul><li>午前：${d[2]}</li><li>午後：${d[3]}</li><li>終わりに：${d[4]}</li></ul></div>`).join('');
+
+const O={'補助':'#7f8fa3','補助 → 部分担当':'#5d8fc9','部分担当':'#2f6fb8','1セッション担当（見守りつき）':'#e07a2e','1セッション担当':'#e07a2e','修了評価':'#2f8a64'};
+const weeks=[
+['2週目','D2','実技①：バランス・リズム化・分化','補助','1つの遊びを6つの工夫で2段階変える'],
+['3週目','D3','実技②：反応・定位','補助 → 部分担当','ウォームアップを担当'],
+['4週目','D4','実技③：連結・変換','部分担当','メイン課題の一部を担当'],
+['5週目','E1','観察と記録','部分担当','観察記録を1件'],
+['6週目','C4','子どもの特性と運動発達','部分担当','担当児の得意・苦手を7つの能力で書く'],
+['7週目','D6','伝え方：見本・言葉・合図','部分担当','自分の指示をふり返る'],
+['8週目','D5','総合・集団ゲーム','1セッション担当（見守りつき）','集団ゲームを担当'],
+['9週目','D7','指導案の作成','1セッション担当','指導案を1本作る'],
+['10週目','C5','理論的な背景（感覚統合とBBIT・座学）','1セッション担当','観察記録をもう1件'],
+['11週目','F1・F2','保護者への伝え方、ケーススタディ','1セッション担当','送迎時の報告をする'],
+['12週目','F3','修了評価（模擬セッション）','修了評価','ふり返りシート']];
+document.getElementById('weekList').innerHTML=weeks.map(w=>`<div class="wk"><div class="n">${w[0]}</div><div>${t(w[1])}${w[2]}</div><div class="ojt" style="background:${O[w[3]]}">${w[3]}</div><div class="task note">現場：${w[4]}</div></div>`).join('');
+
+const mods=[
+['A','理念と心構え',[['A1★','CREDOの理念と運動療育','90分'],['A2★','7つの心構え（ロールプレイ）','120分'],['A3★','制度と5領域','45分']]],
+['B','安全',[['B1★','安全管理と緊急時対応','120分'],['B2★','ケガと応急処置','60分']]],
+['C','理論（知っておくこと）',[['C1★','脳と運動の基礎','90分'],['C2★','コオーディネーション理論①：成り立ちと情報系','90分'],['C3★','コオーディネーション理論②：7つの能力','60分'],['C4★','子どもの特性と運動発達','90分'],['C5','理論的な背景：感覚統合とBBIT（座学のみ）','60分']]],
+['D','コオーディネーション実技（研修の中心）',[['D1★','トレーニングの原理','120分'],['D2★','実技①：感覚をととのえる力','120分'],['D3★','実技②：すばやく動く力','120分'],['D4★','実技③：組み立て切り替える力','120分'],['D5','実技④：総合・集団ゲーム','90分'],['D6★','伝え方：見本・言葉・合図','60分'],['D7★','1回の流れと指導案','90分']]],
+['E','観察と計画',[['E1★','7つの能力で見る観察と記録','120分'],['E2','個別支援計画とモニタリング','90分']]],
+['F','連携と統合',[['F1★','保護者への伝え方','90分'],['F2★','ケーススタディ','90分'],['F3★','修了評価','半日']]]];
+document.getElementById('modList').innerHTML=mods.map(m=>`<div class="mod${m[0]=='D'?' core':''}" style="--c:${C[m[0]]}"><h3><i>${m[0]}</i>${m[1]}</h3><ul>${m[2].map(x=>`<li><span class="no">${x[0].replace('★','<span class=star>★</span>')}</span><span>${x[1]}</span><span class="t">${x[2]}</span></li>`).join('')}</ul></div>`).join('');
+
+const parts=[
+['第1部','導入','#1f3a5f','#e8edf3',[['1 運動療育の位置づけ','A1・A3'],['2 子どもたちの特性理解','C4']]],
+['第2部','運動発達の基礎','#2f6fb8','var(--b2)',[['3 運動発達の基本概念','C1・C4'],['4 エネルギー系と情報系','C1・C2']]],
+['第3部','コオーディネーション理論','#2f6fb8','var(--b2)',[['5 理論の成り立ち','C2'],['6 7つの基礎能力','C3'],['7 発達支援とコオーディネーション','C3']]],
+['第4部','観察と計画','#2f8a64','var(--g2)',[['8 子どもの動きの見方','E1'],['9 個別支援計画への落とし込み','E1・E2']]],
+['第5部','プログラムづくり','#e07a2e','var(--o2)',[['10 組み立て方の基本原則','D1・D6'],['11 能力別の遊びの例','D2〜D5'],['12 1回の流れ','D7']]],
+['第6部','安全と個別配慮','#c0392b','light-dark(#f9e6e3,#3e2220)',[['13 リスクマネジメント','B1・B2'],['14 個別配慮（感覚統合・BBITの背景を含む）','C4・C5・D6']]],
+['第7部','まとめと演習','#7a4fb0','light-dark(#efe8f7,#2e2340)',[['15 ケーススタディ','F2'],['16 振り返りとQ&A','F1・F3']]]];
+document.getElementById('partList').innerHTML=parts.map(p=>`<div class="part" style="--c:${p[2]};--c2:${p[3]}"><div class="pn">${p[0]}</div><div class="pt">${p[1]}</div><ol>${p[4].map(c=>`<li>第${c[0].replace(' ','章 ')}<span>${c[1]}</span></li>`).join('')}</ol></div>`).join('');
+
+const sess=[['① あいさつ・見通し',5,'#1f3a5f','体調と気分の確認、今日の流れと「今日がんばる力」を予告。見通しが安心をつくる'],
+['② ウォームアップ',10,'#2f6fb8','反応・リズム化の遊び。疲れる前に、1本は短く（8〜10秒程度）、休みを十分に'],
+['③ メイン課題',20,'#e07a2e','その日のねらいの能力に重点。6つの工夫でぎりぎりできる段階を選び、すぐに直さず試す時間をとる'],
+['④ 集団ゲーム',15,'#2f8a64','鬼ごっこ・ボール遊びなど総合的な遊び。順番・声かけ・協力、勝ち負けへの反応にも配慮'],
+['⑤ ふり返り',10,'#1f3a5f','呼吸を整え「今日できたこと」を問いかける。できたことを「やればできた！ボード」に書く']];
+document.getElementById('sessBar').innerHTML=sess.map(s=>`<div style="flex:${s[1]};background:${s[2]}">${s[0]}<span>${s[1]}分</span></div>`).join('');
+document.getElementById('sessPts').innerHTML=sess.map(s=>`<div><b style="color:${s[2]}">${s[0]}</b><br>${s[3]}</div>`).join('');
+
+const mind=[['安心が先','否定しない・比べない・失敗を咎めない'],['答えを教えず、気づきを待つ','すぐに直さず「どうしたらうまくいくかな？」'],['結果より「どう動いたか」を見る','7つの能力のものさしで観察し、記録する'],['子どもが選び、子どもが決める','「どっちからやる？」と選択肢を示す'],['とにかくやってみる、そしてふり返る','うまくいかなければ仮説を立てて直す'],['「やればできた！」を見つけ、言葉にし、集める','粘り強さや思いやりも認め、記録して集める'],['感情を整え、学び続けるプロであれ','カッとしたら一呼吸。自分のやり方を見直す']];
+document.getElementById('mindList').innerHTML=mind.map((m,i)=>`<div><small>${i+1}</small><b>${m[0]}</b>${m[1]}</div>`).join('');
+
+const ev=[['確認テスト','各モジュールの終わり','5〜10問（安全は全問正解が必要）'],['実技チェック','1か月・3か月','7つの能力の遊びを指導し、6つの工夫で上げ下げする'],['観察記録','1か月・3か月','「観察 → 仮説 → 目標」の記録を3件以上'],['模擬セッション','3か月','1回の流れで30分のセッションを実施（子ども役は先輩）'],['心構えのふり返り','1週・1か月・3か月','自己評価とメンター評価を照らし合わせる']];
+document.getElementById('evalRows').innerHTML=ev.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const chk=[['CREDOの考え方',['Mission・Vision・5つのコンセプトを説明できる','7つの心構えを、自分の実践の例をあげて説明できる','CREDOが行わないこと（診断・治療・栄養指導、感覚統合やBBITの実技）を説明できる']],
+['コオーディネーション',['7つの能力を3つのまとまりで、遊びの例とともに説明できる','「かんたんな動き＋ひと工夫の負荷」で課題を作り、6つの工夫で上げ下げできる','1回の流れで指導案を書き、実施できる']],
+['安全',['環境チェック・立ち位置・中止のサインを守れる','トリプルH（心臓・頭・熱中症）と基本の応急処置を説明できる']],
+['関わり',['否定しない・比べない声かけができている','すぐに直さず、問いかけて試す時間をとれている','最後を「やればできた！」で終え、記録できている']],
+['観察と記録',['7つの能力で動きを観察し、「観察 → 仮説 → 目標」で記録できる']]];
+document.getElementById('chkList').innerHTML=chk.map(c=>`<h3>${c[0]}</h3><ul>${c[1].map(x=>`<li>${x}</li>`).join('')}</ul>`).join('');
+
+const ask=['7つの心構えの内容と言い回し','「やればできた！ボード」を導入するか、名前と運用','導入研修5日間＋基礎研修3か月、勉強会は週1回60〜90分で回せるか','パートスタッフは★だけにするか、期間を延ばして全部受けるか','講師とメンターの担当、メンターの条件','法定研修を組み込む時期','既存の安全マニュアルの有無（B1で使う）','D6で自分の指導を録画してふり返ってよいか（子どもが映らない形で）','ノウハウ体系・説明動画をコオーディネーション中心に改訂するか','最初に作る教材'];
+document.getElementById('askList').innerHTML=ask.map(a=>`<li>${a}</li>`).join('');
+const make=['導入研修のスライド（A1〜D1）','7つの心構えカード（現場に貼れる1枚もの）','活動カード集（7つの能力ごと、6つの工夫での上げ下げと安全上の注意）','指導案テンプレート（1回の流れ）','観察記録シート（観察 → 仮説 → 目標）','やればできた！ボードの様式と運用ルール','確認テスト、声かけロールプレイの台本'];
+document.getElementById('makeList').innerHTML=make.map(a=>`<li>${a}</li>`).join('');
+}
+</script>
+</body>
+</html>
